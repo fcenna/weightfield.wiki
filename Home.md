@@ -13,4 +13,4 @@ How to run Weightfield2
 or  
 `make -f Makefile_MacOS10.10_root6` if you are running ROOT6 with MacOS10.10  
 
-2) ./weightfield
+2) `./weightfield &`
