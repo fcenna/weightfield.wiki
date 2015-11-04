@@ -1,4 +1,13 @@
 ![Weightfileld2 GUI](https://raw.githubusercontent.com/fcenna/weightfield/master/images/weightfield.jpg)
+### To run the program  
+
+1. First insert the values that fit your simulation,  
+2. Then push the Calculate Potentials button,  
+3. and then Calculate Currents.  
+The results of the simulation are shown in the four tabs  
+![WF tabs](https://raw.githubusercontent.com/fcenna/weightfield/master/images/wf_tabs.jpg)
+
+
 
 ### Run Configuration
 
