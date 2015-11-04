@@ -1,3 +1,5 @@
+![Weightfileld2 GUI](https://raw.githubusercontent.com/fcenna/weightfield/master/images/weightfield.jpg)
+
 ### Run Configuration
 
 **Precision**: the program can track every charge, or one every 2, 3...10. For example, if precision = 4, the program tracks 1 every 4 particles.  
