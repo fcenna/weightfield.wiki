@@ -1,4 +1,7 @@
 ![Weightfileld2 GUI](https://raw.githubusercontent.com/fcenna/weightfield/master/images/weightfield.jpg)
+The [manual ](http://personalpages.to.infn.it/~cartigli/Weightfield2/Manual_files/Manual_Weightfield.pdf) 
+of the initial version of Weightfield explains the basics feature of the program 
+
 ### To run the program  
 
 1. First insert the values that fit your simulation,  
